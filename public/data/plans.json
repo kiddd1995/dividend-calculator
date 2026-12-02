@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-13T14:07:17.762Z",
+  "generatedAt": "2026-12-02T11:44:38.019Z",
   "defaultProjectId": "stable1",
   "plans": [
     {
@@ -23,8 +23,8 @@
       "name": "資金活用專案－主方案一",
       "allocations": {
         "ap": 40,
-        "invesco": 45,
-        "qqq": 15
+        "AMg7": 45,
+        "allianzTaiwanTech": 15
       }
     },
     {
@@ -32,7 +32,7 @@
       "name": "資金活用專案－主方案二",
       "allocations": {
         "ap": 35,
-        "invesco": 50,
+        "AMg7": 50,
         "qqq": 15
       }
     },
@@ -42,7 +42,7 @@
       "allocations": {
         "ap": 35,
         "invesco": 55,
-        "qqq": 10
+        "allianzTaiwanTech": 10
       }
     },
     {

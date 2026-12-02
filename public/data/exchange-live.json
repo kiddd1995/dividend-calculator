@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T22:23:24.876Z",
+  "generatedAt": "2026-12-02T11:17:39.821Z",
   "staleAfterDays": 7,
   "rates": [
     {
       "currencyPair": "USD/TWD",
-      "spotBuyingRate": 32.926,
-      "spotSellingRate": 33.026,
-      "rateDate": "2026-12-01",
-      "sourceName": "凱基銀行",
-      "sourceUrl": "https://www.kgibank.com.tw/zh-tw/personal/interest-rate/fx",
-      "fetchedAt": "2026-12-01T22:23:24.876Z",
+      "spotBuyingRate": 32.945,
+      "spotSellingRate": 33.095,
+      "rateDate": "2026-12-02",
+      "sourceName": "臺灣銀行",
+      "sourceUrl": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
+      "fetchedAt": "2026-12-02T11:17:39.821Z",
       "status": "success",
-      "fallbackLevel": "secondary",
-      "failureReason": "臺灣銀行：找不到美元即期買入、賣出或匯率日期"
+      "fallbackLevel": "primary",
+      "failureReason": null
     }
   ]
 }

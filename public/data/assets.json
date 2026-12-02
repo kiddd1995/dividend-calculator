@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-13T14:07:17.762Z",
+  "generatedAt": "2026-12-02T11:44:38.019Z",
   "dataStatus": "Excel 設定資料（備援值含測試資料）",
   "sourceWorkbook": "配息計算機資料設定表_自動抓取版.xlsx",
   "assets": [
@@ -123,7 +123,7 @@
       "distributionFetchMethod": "html",
       "fallbackNav": 8.5933,
       "fallbackDistributionPerUnit": 0.055,
-      "fallbackAnnualDistributionRate": 0.0768040217378655,
+      "fallbackAnnualDistributionRate": 0.07680402173786556,
       "fallbackDate": "2026-08-19",
       "marketScenarioDrawdown": -0.0409,
       "extremeStressDrawdown": 0.4,
